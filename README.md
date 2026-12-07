@@ -41,10 +41,7 @@ To hide every "To add" note at once, set `showPlaceholders: false` in
 
 ### Replacing the CV or photo
 
-- CV: the Word file `cv/CV_Karanam_UALR.docx` is the master copy. Edit it, then
-  run `python3 scripts/build-cv.py` (needs LibreOffice) to rebuild
-  `static/cv.pdf`, and commit both. The `cv/` folder is not published; only
-  the PDF is.
+- CV: replace `static/cv.pdf` with a file of the same name.
 - Photo: replace the `vamshi-karanam-*.jpg` and `.webp` files in
   `static/assets/img/` (800 and 480 pixels wide, 4:5 portrait).
 
