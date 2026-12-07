@@ -77,5 +77,4 @@ vercel.json     Tells Vercel to run build.mjs and serve dist/
   `static/assets/js/ifgnoise.js`, shared with the Drill a well simulation.
 - Maps are drawn at build time from Natural Earth coastlines (public domain).
   They deliberately show no political boundaries.
-- Fonts are Archivo and Source Serif 4, both under the SIL Open Font License,
-  served from this site rather than from a third party.
+- The font is Google Sans (SIL Open Font License), loaded from Google Fonts.
