@@ -113,8 +113,11 @@ address { font-style: normal; }
 cite { font-style: italic; }
 strong { font-weight: 650; }
 
-a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
-a:hover { color: var(--accent-strong); text-decoration-thickness: 2px; }
+a { color: var(--accent); text-decoration: none; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { color: var(--accent-strong); text-decoration: underline; }
+/* Inside paragraphs, keep the underline so links stand out from the text. */
+p:not(.pub-title, .news-title) a, dd a { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent); }
+p a:hover, dd a:hover { text-decoration-color: currentColor; }
 :focus-visible { outline: 2px solid var(--violet); outline-offset: 3px; border-radius: 2px; }
 
 ul.plain, ol.plain { list-style: none; padding: 0; }
@@ -211,7 +214,7 @@ html.no-js .nav-toggle, html.no-js .theme-toggle { display: none; }
 @media (max-width: 899px) { .research-grid { grid-template-columns: minmax(0, 1fr); } }
 .theme-list { margin-top: 0.9rem; }
 .theme-list li { padding: 0.45rem 0; border-top: 1px solid var(--line); }
-.theme-list a { font-family: var(--sans); font-weight: 600; }
+.theme-list a { font-family: var(--sans); font-weight: 500; }
 .theme-list .place { display: block; color: var(--ink-2); }
 .fringe-frame {
   aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--radius);
@@ -373,7 +376,7 @@ input[type="range"] { width: 100%; accent-color: var(--accent); height: 1.75rem;
 
 .pub-list .pub { padding: 0.7rem 0; border-top: 1px solid var(--line); }
 .pub-list .pub:first-child { border-top: 0; padding-top: 0; }
-.pub-title { font-family: var(--sans); font-weight: 600; font-size: 1.0625rem; line-height: 1.35; }
+.pub-title { font-family: var(--sans); font-weight: 500; font-size: 1.0625rem; line-height: 1.35; }
 .pub .pub-meta { margin-top: 0.3rem; font-size: 1rem; color: var(--ink-2); line-height: 1.5; }
 .pub-meta strong { color: var(--ink); font-weight: 700; }
 .pub .pub-tags { margin-top: 0.4rem; display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; align-items: center; }
