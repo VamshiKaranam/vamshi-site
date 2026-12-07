@@ -130,7 +130,6 @@ ul.plain, ol.plain { list-style: none; padding: 0; }
 
 /* ── Buttons and links that act like buttons ─────────────────────────────── */
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; align-items: center; margin-top: 0.9rem; font-family: var(--sans); }
-.actions > a:not(.btn) { font-weight: 550; }
 .btn {
   display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0.55rem 1.15rem;
   background: var(--ink); color: var(--paper); border: 1.5px solid var(--ink); border-radius: var(--radius);
@@ -191,7 +190,7 @@ html.no-js .nav-toggle, html.no-js .theme-toggle { display: none; }
 .intro-role { margin-top: 0.6rem; font-family: var(--sans); font-size: 1.1875rem; line-height: 1.45; color: var(--ink-2); }
 .intro-role strong { font-weight: 600; color: var(--ink); }
 .intro-bio { margin-top: 1rem; }
-.intro-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.75rem; margin-top: 1rem; padding: 0; list-style: none; font-family: var(--sans); font-size: 1.0625rem; font-weight: 550; }
+.intro-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.75rem; margin-top: 1rem; padding: 0; list-style: none; font-family: var(--sans); font-size: 1.0625rem; }
 @media (max-width: 699px) {
   /* On phones the photo sits beside the name and title, and the bio runs
      full width underneath. */
@@ -375,8 +374,6 @@ input[type="range"] { width: 100%; accent-color: var(--accent); height: 1.75rem;
 .pub-list .pub { padding: 0.7rem 0; border-top: 1px solid var(--line); }
 .pub-list .pub:first-child { border-top: 0; padding-top: 0; }
 .pub-title { font-family: var(--sans); font-weight: 600; font-size: 1.0625rem; line-height: 1.35; }
-.pub-title a { color: var(--ink); text-decoration-color: var(--line-strong); }
-.pub-title a:hover { color: var(--accent); }
 .pub .pub-meta { margin-top: 0.3rem; font-size: 1rem; color: var(--ink-2); line-height: 1.5; }
 .pub-meta strong { color: var(--ink); font-weight: 700; }
 .pub .pub-tags { margin-top: 0.4rem; display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; align-items: center; }
@@ -524,8 +521,6 @@ html.no-js .filter-layout { grid-template-columns: minmax(0, 1fr); }
 .headline-grid li { padding: 0.9rem 1.25rem 1rem 0; max-width: none; }
 .headline-grid li + li { padding-left: 1.25rem; border-left: 1px solid var(--line); }
 .headline { margin-top: 0.5rem; font-size: 1.1875rem; line-height: 1.22; font-weight: 600; max-width: 24ch; }
-.headline a { color: var(--ink); text-decoration: none; }
-.headline a:hover { color: var(--accent); text-decoration: underline; }
 .news-outlet { font-family: var(--sans); font-size: 0.9375rem; font-weight: 700; color: var(--ink); }
 .news-outlet .when { font-weight: 400; margin-left: 0.4rem; }
 .headline-grid .news-outlet .when { display: block; margin-left: 0; }
@@ -543,8 +538,6 @@ html.no-js .filter-layout { grid-template-columns: minmax(0, 1fr); }
 .news-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr)); gap: 0 3rem; }
 .news-item { padding: 0.6rem 0; border-top: 1px solid var(--line); }
 .news-item .news-title { margin-top: 0.2rem; line-height: 1.4; }
-.news-item .news-title a { color: var(--ink); text-decoration-color: var(--line-strong); }
-.news-item .news-title a:hover { color: var(--accent); }
 .news-item .news-by { margin-top: 0.15rem; font-family: var(--sans); font-size: var(--step--1); color: var(--muted); }
 
 /* ── Teaching, group, contact ─────────────────────────────────────────────── */
