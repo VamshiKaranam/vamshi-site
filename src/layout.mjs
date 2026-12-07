@@ -39,8 +39,9 @@ export function page({ route, title, description, body, assets, scripts = [], js
 <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
 <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/archivo-var.woff2">
-<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/source-serif-4-var.woff2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400..700;1,400..700&display=swap">
 <link rel="stylesheet" href="${assets('/assets/css/site.css')}">
 ${themeScript}
 ${jsonLd ? raw(`<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>`) : ''}

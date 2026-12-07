@@ -161,7 +161,7 @@
     ctx.fillRect(bx - 5 * u, by - 18 * u, bar + 10 * u, 24 * u);
     ctx.fillStyle = '#1a1c20';
     ctx.fillRect(bx, by, bar, 3 * u);
-    ctx.font = '600 ' + (11 * u) + 'px Archivo, system-ui, sans-serif';
+    ctx.font = '600 ' + (11 * u) + 'px "Google Sans", system-ui, sans-serif';
     ctx.fillText('5 km', bx, by - 5 * u);
   }
 
