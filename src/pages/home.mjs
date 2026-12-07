@@ -47,7 +47,7 @@ export function body() {
       <ul class="intro-links">
         <li><a href="mailto:${site.email}">${site.email}</a></li>
         <li><a href="${site.cv}">CV</a></li>
-        ${['Google Scholar', 'ORCID'].map((l) => (profile(l) ? html`<li>${link(profile(l).url, l)}</li>` : ''))}
+        ${['Google Scholar', 'LinkedIn'].map((l) => (profile(l) ? html`<li>${link(profile(l).url, l)}</li>` : ''))}
         <li><a href="/about">More about me</a></li>
       </ul>
     </div>
