@@ -39,6 +39,9 @@
   --radius: 4px;
   color-scheme: light;
 }
+/* Big monitors: let the page column grow so lists and sidebars use more of the screen.
+   Paragraphs keep their own 70ch limit, so reading line length does not change. */
+@media (min-width: 1600px) { :root { --max: 84rem; } }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
