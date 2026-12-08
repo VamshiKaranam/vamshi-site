@@ -144,6 +144,8 @@ ul.plain, ol.plain { list-style: none; padding: 0; }
 /* ── Header ───────────────────────────────────────────────────────────────── */
 .site-header { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); transition: transform 0.25s ease; }
 .header-row { display: flex; align-items: center; gap: 1rem; min-height: 4.5rem; }
+/* The top bar uses the full screen width on any monitor; page content stays in the --max column. */
+.site-header .header-row { max-width: none; }
 .brand { display: inline-flex; align-items: center; gap: 0.6rem; color: var(--ink); text-decoration: none; font-family: var(--sans); font-weight: 700; font-size: 1.1875rem; letter-spacing: -0.01em; margin-right: auto; }
 .brand:hover { color: var(--ink); }
 .brand svg { flex: none; }
