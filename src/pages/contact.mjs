@@ -35,7 +35,7 @@ ${pageHead({
       <h2>Profiles</h2>
       <ul class="plain">
         ${site.profiles.map((p) => html`<li><a href="${p.url}" target="_blank" rel="noopener">${p.label}</a></li>`)}
-        <li><a href="${site.cv}" target="_blank" rel="noopener">CV</a></li>
+        <li><a href="${site.cv}" target="_blank" rel="noopener">Curriculum Vitae</a></li>
       </ul>
       ${site.profiles.some((p) => p.label === 'ORCID') ? '' : todo('ORCID iD.')}
     </div>
