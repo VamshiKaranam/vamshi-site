@@ -75,13 +75,20 @@ export const publications = [
     title: 'Energy Infrastructure Monitoring with InSAR in Central Basin Platform, West Texas, USA',
   },
 
-  // ── Dissertation ────────────────────────────────────────────────────────
+  // ── Dissertations ───────────────────────────────────────────────────────
   {
     type: 'thesis', year: 2026, themes: ['energy'],
     authors: 'Karanam, V.',
     title: 'Decadal-Scale InSAR Monitoring and Poroelastic Modeling of Fluid-Driven Geohazards in the Permian Basin',
     venue: 'Ph.D. dissertation, Southern Methodist University',
     url: 'https://scholar.smu.edu/hum_sci_earthsciences_etds/43',
+  },
+  {
+    type: 'thesis', year: 2020, themes: ['jharia'],
+    authors: 'Karanam, V.',
+    title: 'Multi-Sensor Analysis of Coal Fire Induced Land Subsidence in Jharia Coalfields, India',
+    venue: 'M.Tech dissertation, Indian Institute of Technology Roorkee',
+    url: 'https://www.ipi.uni-hannover.de/fileadmin/ipi/abschlussarbeiten/master/2020/Vamshi_Thesis_report_AC_Abstract_Web.pdf',
   },
 
   // ── Conference presentations ────────────────────────────────────────────
@@ -188,6 +195,6 @@ export const publications = [
 export const publicationTypes = {
   journal: 'Journal articles',
   preparation: 'In preparation or under review',
-  thesis: 'Dissertation',
+  thesis: 'Dissertations',
   conference: 'Conference presentations',
 };
