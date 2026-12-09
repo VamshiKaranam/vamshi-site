@@ -7,7 +7,7 @@ export const route = '/teaching';
 export const file = 'teaching.html';
 export const title = 'Teaching';
 export const description =
-  'Courses taught by Vamshi Karanam at the University of Arkansas at Little Rock: Earth and the Environment, its lab, and GIS I.';
+  'Courses taught by Vamshi Karanam at the University of Arkansas at Little Rock: Earth and the Environment, its lab, GIS I, and Introduction to Remote Sensing.';
 
 export function body() {
   return html`

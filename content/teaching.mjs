@@ -18,7 +18,7 @@ export const courses = [
     level: null, // e.g. 'Undergraduate'
     description:
       'An introduction to how the Earth works: its materials, the processes that shape its surface, and the ways people depend on and alter the environment.',
-    terms: 'Fall 2026',
+    terms: 'Fall 2026 and Spring 2027',
   },
   {
     name: 'Earth and the Environment Lab',
@@ -35,6 +35,14 @@ export const courses = [
     description:
       'A first course in geographic information systems: spatial data, map projections, analysis and cartography, taught through practical projects.',
     terms: 'Fall 2026',
+  },
+  {
+    name: 'Introduction to Remote Sensing',
+    code: 'GEOL 42604/52604',
+    level: null,
+    description:
+      'How satellites and other sensors observe the Earth: how the data are collected, processed and interpreted, with a weekly lab on image-processing software and solving scientific problems with spatial data.',
+    terms: 'Spring 2027',
   },
 ];
 
