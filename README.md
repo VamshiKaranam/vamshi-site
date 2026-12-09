@@ -1,4 +1,4 @@
-# vamshikaranam.vercel.app
+# vamshikaranam.com
 
 The academic website of Vamshi Karanam, Assistant Professor of Geology at the
 University of Arkansas at Little Rock.
@@ -23,32 +23,17 @@ with a short note explaining its fields.
 You can edit these directly on GitHub (open the file, click the pencil icon,
 commit). Vercel rebuilds the site within a minute.
 
-### Things still to fill in
-
-The site marks missing items with a yellow "To add" note. They are:
-
-- **Research figures**: put images in `static/assets/img/research/` and set
-  `figure.src` for each theme in `content/research.mjs`.
-
-Other things you can switch on later, in `content/teaching.mjs`:
+### Optional, in `content/teaching.mjs`
 
 - **Lab members**: add students to `group.members`; the People section then appears on the Lab page.
 - **Openings**: set `group.openings` when you have positions to advertise.
-- **Course details**: update `code`, `level` and `terms` for each course as terms change.
-
-To hide every "To add" note at once, set `showPlaceholders: false` in
-`content/site.mjs`.
+- **Courses**: update `terms` as the semesters change.
 
 ### Replacing the CV or photo
 
 - CV: replace `static/cv.pdf` with a file of the same name.
 - Photo: replace the `vamshi-karanam-*.jpg` and `.webp` files in
   `static/assets/img/` (800 and 480 pixels wide, 4:5 portrait).
-
-### Moving to a custom domain
-
-Add the domain in Vercel, then change `url` at the top of `content/site.mjs` so
-the sitemap and link previews use the new address.
 
 ## Previewing on your own computer
 
@@ -65,8 +50,8 @@ Then open http://localhost:3000. Run it again after editing content.
 ```
 content/        The words and data (edit these)
 src/            Page templates and the map-drawing code
-static/         Files copied to the site as they are: CSS, JavaScript, fonts, images, cv.pdf
-scripts/        Local preview server; one-off helper that prepares the map coastlines
+static/         Files copied to the site as they are: CSS, JavaScript, images, cv.pdf
+scripts/        Local preview server
 build.mjs       Builds everything into dist/
 vercel.json     Tells Vercel to run build.mjs and serve dist/
 ```

@@ -6,8 +6,8 @@ export const site = {
   // (the research figures). Set to false to hide them.
   showPlaceholders: false,
 
-  // Change this when the custom domain is live. It is used for the sitemap,
-  // canonical links and the preview image shown when the site is shared.
+  // Used for the sitemap, canonical links and the preview image shown when the
+  // site is shared.
   url: 'https://vamshikaranam.com',
 
   name: 'Vamshi Karanam',

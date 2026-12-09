@@ -1,4 +1,4 @@
-// Map drawing without any libraries: two projections, a fitter, and SVG path
+// Map drawing without any libraries: a projection, a fitter, and SVG path
 // builders. Coastlines come from src/geo/*.json (Natural Earth, public domain).
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -16,17 +16,6 @@ export function laea(lat0, lon0) {
     const p = lat * D, l = (lon - lon0) * D;
     const k = Math.sqrt(2 / (1 + s0 * Math.sin(p) + c0 * Math.cos(p) * Math.cos(l)));
     return [k * Math.cos(p) * Math.sin(l), -k * (c0 * Math.sin(p) - s0 * Math.cos(p) * Math.cos(l))];
-  };
-}
-
-// Equal Earth, for the world strip.
-export function equalEarth(lon0 = 0) {
-  const A1 = 1.340264, A2 = -0.081106, A3 = 0.000893, A4 = 0.003796, M = Math.sqrt(3) / 2;
-  return ([lon, lat]) => {
-    const t = Math.asin(M * Math.sin(lat * D)), t2 = t * t, t6 = t2 * t2 * t2;
-    const x = ((lon - lon0) * D * Math.cos(t)) / (M * (A1 + 3 * A2 * t2 + t6 * (7 * A3 + 9 * A4 * t2)));
-    const y = t * (A1 + A2 * t2 + t6 * (A3 + A4 * t2));
-    return [x, -y];
   };
 }
 
@@ -79,22 +68,6 @@ export function graticule([w, s, e, n], step) {
     const l = []; for (let lon = w; lon <= e; lon += 1) l.push([lon, lat]); lines.push(l);
   }
   return lines;
-}
-
-// Points along the great circle from a to b ([lon, lat] pairs).
-export function greatCircle(a, b, steps = 48) {
-  const toV = ([lon, lat]) => [Math.cos(lat * D) * Math.cos(lon * D), Math.cos(lat * D) * Math.sin(lon * D), Math.sin(lat * D)];
-  const va = toV(a), vb = toV(b);
-  const dot = Math.min(1, Math.max(-1, va[0] * vb[0] + va[1] * vb[1] + va[2] * vb[2]));
-  const om = Math.acos(dot);
-  if (om < 1e-9) return [a, b];
-  const out = [];
-  for (let i = 0; i <= steps; i++) {
-    const t = i / steps, ka = Math.sin((1 - t) * om) / Math.sin(om), kb = Math.sin(t * om) / Math.sin(om);
-    const v = [ka * va[0] + kb * vb[0], ka * va[1] + kb * vb[1], ka * va[2] + kb * vb[2]];
-    out.push([Math.atan2(v[1], v[0]) / D, Math.atan2(v[2], Math.hypot(v[0], v[1])) / D]);
-  }
-  return out;
 }
 
 export function formatLatLon(lat, lon) {
