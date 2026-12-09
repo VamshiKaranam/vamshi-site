@@ -4,7 +4,7 @@ export const bio = [
   'I am an Assistant Professor of Geology at the University of Arkansas at Little Rock. I use satellite remote sensing to study geohazards, mostly ground deformation caused by oil and gas production, wastewater injection, mining and groundwater pumping.',
   'I did not start in the earth sciences. I trained as an architect at NIT Calicut, then moved to geospatial engineering at IIT Roorkee for my master’s. A DAAD fellowship took me to Leibniz University Hannover, and later I worked at GFZ Potsdam. That is where I began working with radar remote sensing, on coal fires in the Jharia Coalfields and subsidence in Delhi.',
   'For my Ph.D. in Geophysics at Southern Methodist University I studied ground deformation and well blowouts in the Permian Basin, with support from a NASA FINESST award. That work is still the main part of my research.',
-  'At UA Little Rock I teach Earth and the Environment and GIS, and I am setting up the Earth Observation and Geohazards Lab.',
+  'At UA Little Rock I teach remote sensing, GIS, and Earth and the Environment. I am also setting up the Earth Observation and Geohazards Lab.',
 ];
 
 // A candid photo shown under the bio on the About page. Set to null to hide.
@@ -28,7 +28,7 @@ export const updates = [
 
 export const positions = [
   { years: '2026–present', role: 'Assistant Professor of Geology', org: 'University of Arkansas at Little Rock',
-    detail: 'Teaching Earth and the Environment, its lab, GIS I, and Introduction to Remote Sensing. Research on InSAR- and GNSS-based deformation monitoring and poroelastic modeling of environmental and energy-related hazards.' },
+    detail: 'Teaching Introduction to Remote Sensing, GIS I, and Earth and the Environment with its lab. Research on InSAR- and GNSS-based deformation monitoring and poroelastic modeling of environmental and energy-related hazards.' },
   { years: '2021–2025', role: 'Research Assistant, SMU Radar Lab', org: 'Southern Methodist University, Dallas',
     detail: 'Advisor: Dr. Zhong Lu. Long-term InSAR and GNSS deformation products for the Permian Basin; wastewater-related well blowouts; geocoded SLC offset tracking and 3D deformation workflows for NISAR; 3D poroelastic models of subsurface stress.' },
   { years: '2021', role: 'Research Assistant, Department of Geospatial Engineering', org: 'IIT Roorkee, India',

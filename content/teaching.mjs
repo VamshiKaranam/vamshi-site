@@ -13,6 +13,22 @@ export const fieldPhoto = {
 
 export const courses = [
   {
+    name: 'Introduction to Remote Sensing',
+    code: 'GEOL 42604/52604',
+    level: null,
+    description:
+      'How satellites and other sensors observe the Earth: how the data are collected, processed and interpreted, with a weekly lab on image-processing software and solving scientific problems with spatial data.',
+    terms: 'Spring 2027',
+  },
+  {
+    name: 'GIS I',
+    code: 'GEOL 42104',
+    level: null,
+    description:
+      'A first course in geographic information systems: spatial data, map projections, analysis and cartography, taught through practical projects.',
+    terms: 'Fall 2026',
+  },
+  {
     name: 'Earth and the Environment',
     code: 'GEOL 11203',
     level: null, // e.g. 'Undergraduate'
@@ -27,22 +43,6 @@ export const courses = [
     description:
       'The hands-on companion to the lecture: minerals and rocks, maps, and working with real environmental data.',
     terms: 'Fall 2026',
-  },
-  {
-    name: 'GIS I',
-    code: 'GEOL 42104',
-    level: null,
-    description:
-      'A first course in geographic information systems: spatial data, map projections, analysis and cartography, taught through practical projects.',
-    terms: 'Fall 2026',
-  },
-  {
-    name: 'Introduction to Remote Sensing',
-    code: 'GEOL 42604/52604',
-    level: null,
-    description:
-      'How satellites and other sensors observe the Earth: how the data are collected, processed and interpreted, with a weekly lab on image-processing software and solving scientific problems with spatial data.',
-    terms: 'Spring 2027',
   },
 ];
 
