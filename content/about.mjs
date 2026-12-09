@@ -28,7 +28,7 @@ export const updates = [
 
 export const positions = [
   { years: '2026–present', role: 'Assistant Professor of Geology', org: 'University of Arkansas at Little Rock',
-    detail: 'Teaching Earth and the Environment, its lab, and GIS I. Research on InSAR- and GNSS-based deformation monitoring and poroelastic modeling of environmental and energy-related hazards.' },
+    detail: 'Teaching Earth and the Environment, its lab, GIS I, and Introduction to Remote Sensing. Research on InSAR- and GNSS-based deformation monitoring and poroelastic modeling of environmental and energy-related hazards.' },
   { years: '2021–2025', role: 'Research Assistant, SMU Radar Lab', org: 'Southern Methodist University, Dallas',
     detail: 'Advisor: Dr. Zhong Lu. Long-term InSAR and GNSS deformation products for the Permian Basin; wastewater-related well blowouts; geocoded SLC offset tracking and 3D deformation workflows for NISAR; 3D poroelastic models of subsurface stress.' },
   { years: '2021', role: 'Research Assistant, Department of Geospatial Engineering', org: 'IIT Roorkee, India',
