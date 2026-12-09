@@ -29,8 +29,8 @@ export const site = {
 
   profiles: [
     { label: 'Google Scholar', url: 'https://scholar.google.com/citations?user=Wh0nbK0AAAAJ&hl=en' },
-    { label: 'ResearchGate', url: 'https://www.researchgate.net/profile/Vamshi-Karanam-2' },
     { label: 'LinkedIn', url: 'https://www.linkedin.com/in/vamshikaranam/' },
+    { label: 'ResearchGate', url: 'https://www.researchgate.net/profile/Vamshi-Karanam-2' },
     { label: 'ORCID', url: 'https://orcid.org/0000-0002-6845-2578' },
   ],
 
