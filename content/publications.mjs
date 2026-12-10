@@ -2,12 +2,13 @@
 //   type:   'journal' | 'conference' | 'preparation' | 'thesis'
 //   themes: any of 'energy', 'jharia', 'cities', 'terrain', 'methods' (see content/research.mjs)
 //   note:   optional, e.g. 'Oral', 'Poster', 'Invited'
+//   home:   optional, 1, 2, 3…: shows the paper on the home page, in that order
 // Your own name is highlighted automatically wherever "Karanam, V." appears.
 
 export const publications = [
   // ── Journal articles ────────────────────────────────────────────────────
   {
-    type: 'journal', year: 2026, themes: ['terrain'],
+    type: 'journal', year: 2026, themes: ['terrain'], home: 3,
     authors: 'Sui, Q.; Lu, Z.; Meng, T.; Kim, J.-W.; Higman, B.; Dai, C.; Budukumah, E.; McColl, S.; Howat, I.; Hults, C.; Karanam, V.; Liang, K.',
     title: 'Hydrometeorological and Topographic Controls Govern Spatiotemporal Heterogeneity in Rock Glacier Kinematics: Insights from Satellite Interferometry in Southeastern Alaska',
     venue: 'Journal of Geophysical Research: Earth Surface', details: '131(4)',
@@ -28,7 +29,7 @@ export const publications = [
     doi: '10.1029/2024EA004027',
   },
   {
-    type: 'journal', year: 2024, themes: ['energy'], featured: true,
+    type: 'journal', year: 2024, themes: ['energy'], home: 1,
     authors: 'Karanam, V.; Lu, Z.; Kim, J.',
     title: 'Investigation of Oil Well Blowouts Triggered by Wastewater Injection in the Permian Basin, USA',
     venue: 'Geophysical Research Letters', details: '51, e2024GL109435',
@@ -42,7 +43,7 @@ export const publications = [
     doi: '10.1785/0320240011',
   },
   {
-    type: 'journal', year: 2023, themes: ['energy'],
+    type: 'journal', year: 2023, themes: ['energy'], home: 2,
     authors: 'Karanam, V.; Lu, Z.',
     title: 'Hydrocarbon production induced land deformation over Permian Basin; analysis using persistent scatterer interferometry and numerical modeling',
     venue: 'International Journal of Applied Earth Observation and Geoinformation', details: '122, 103424',

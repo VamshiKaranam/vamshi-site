@@ -1,6 +1,7 @@
 // Press coverage. To add a story, copy an entry and change the fields.
 //   date:  'YYYY-MM-DD', or just 'YYYY' if the exact day isn't known
 //   story: one of the keys in `stories` below
+//   home:  optional, true to show the story on the home page
 
 export const stories = {
   blowouts: {
@@ -30,7 +31,7 @@ export const stories = {
 };
 
 export const media = [
-  { date: '2025-09-16', story: 'blowouts', outlet: 'Bloomberg', author: 'Crowley, K.; Wethe, D.; Merrill, D.', featured: true,
+  { date: '2025-09-16', story: 'blowouts', outlet: 'Bloomberg', author: 'Crowley, K.; Wethe, D.; Merrill, D.', featured: true, home: true,
     title: 'Texas Oil Boom Spawns a Toxic Crisis of the Industry’s Own Making',
     url: 'https://www.bloomberg.com/graphics/2025-permian-basin-geyser/' },
   { date: '2024-11-04', story: 'blowouts', outlet: 'Newsweek', author: 'Chowdhury, S.', featured: true,
@@ -48,7 +49,7 @@ export const media = [
   { date: '2024-08-20', story: 'blowouts', outlet: 'Houston Chronicle', author: 'Tomlinson, C.',
     title: 'A zombie well apocalypse is coming for the Permian Basin. Texas regulators are not keeping up.',
     url: 'https://www.houstonchronicle.com/business/columnists/tomlinson/article/texas-oil-zombie-well-water-19664264.php' },
-  { date: '2024-08-14', story: 'blowouts', outlet: 'Reuters', author: 'Volcovici, V.', featured: true,
+  { date: '2024-08-14', story: 'blowouts', outlet: 'Reuters', author: 'Volcovici, V.', featured: true, home: true,
     title: 'Texas oil regulator under scrutiny as zombie wells gush back to life.',
     url: 'https://www.reuters.com/business/energy/texas-oil-regulator-under-scrutiny-zombie-wells-gush-back-life-2024-08-14/' },
   { date: '2024-08-14', story: 'blowouts', outlet: 'Fast Company', author: 'Volcovici, V.',
@@ -60,7 +61,7 @@ export const media = [
   { date: '2024-08-07', story: 'blowouts', outlet: 'Inside Climate News', author: 'Baddour, D.',
     title: 'Study Links Permian Blowouts With Wastewater Injection.',
     url: 'https://insideclimatenews.org/news/07082024/permian-basin-oil-well-blowouts-linked-with-wastewater-injection/' },
-  { date: '2024-08-07', story: 'blowouts', outlet: 'The Texas Tribune', author: 'Ramos, N.C.; Baddour, D.', featured: true,
+  { date: '2024-08-07', story: 'blowouts', outlet: 'The Texas Tribune', author: 'Ramos, N.C.; Baddour, D.', featured: true, home: true,
     title: 'Ranchers reported abandoned oil wells spewing wastewater. A new study blames fracking.',
     url: 'https://www.texastribune.org/2024/08/07/texas-oil-fracking-wastewater-injection-blowouts-permian-basin/' },
   { date: '2024-08-07', story: 'earthquakes', outlet: 'Axios Dallas', author: 'Tsiaperas, T.',

@@ -19,11 +19,7 @@ export const candid = {
 // Shown on the home page. Newest first. `url` is optional.
 export const updates = [
   { year: 2026, text: 'Received a UA Little Rock Sustainability Grant to map where campus gets hottest, using satellites and ground sensors, to guide shade and tree planting.', url: 'https://ualr.edu/sustainability/sustainability/competitions/' },
-  { year: 2026, text: 'Joined the University of Arkansas at Little Rock as Assistant Professor of Geology.' },
   { year: 2026, text: 'Named one of Geospatial World’s 50 Rising Stars.', url: 'https://geospatialworld.net/rising-stars/2026/' },
-  { year: 2026, text: 'Completed a Ph.D. in Geophysics at Southern Methodist University.', url: 'https://scholar.smu.edu/hum_sci_earthsciences_etds/43' },
-  { year: 2026, text: 'New paper on rock glacier motion in Southeastern Alaska, in JGR: Earth Surface.', url: 'https://doi.org/10.1029/2025JF008895' },
-  { year: 2025, text: 'Research featured in Bloomberg’s “Texas Oil Boom Spawns a Toxic Crisis of the Industry’s Own Making.”', url: 'https://www.bloomberg.com/graphics/2025-permian-basin-geyser/' },
 ];
 
 export const positions = [

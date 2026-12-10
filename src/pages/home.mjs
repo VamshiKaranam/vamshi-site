@@ -29,8 +29,8 @@ export const jsonLd = {
 const sortKey = (d) => (d.length === 4 ? `${d}-12-31` : d);
 
 export function body() {
-  const recent = publications.filter((p) => p.type === 'journal').slice(0, 4);
-  const press = media.filter((m) => m.featured).sort((a, b) => sortKey(b.date).localeCompare(sortKey(a.date))).slice(0, 4);
+  const selected = publications.filter((p) => p.home).sort((a, b) => a.home - b.home);
+  const press = media.filter((m) => m.home).sort((a, b) => sortKey(b.date).localeCompare(sortKey(a.date)));
   const profile = (label) => site.profiles.find((p) => p.label === label);
 
   return html`
@@ -42,7 +42,7 @@ export function body() {
       <p class="intro-role"><strong>${site.title}</strong><br>${site.department}, ${site.institution}</p>
       <div class="intro-bio">
         <p>I use satellites to understand geohazards. For example, when oil, gas or water is pumped out of the subsurface, or wastewater is pumped in, the land above sinks and rises, usually too slowly for anyone to notice. I measure that motion with radar interferometry (InSAR) and GNSS, and use geomechanical models to work out what is driving it underground. Most of my work is in the Permian Basin of West Texas and New Mexico, where production and injection have reactivated faults and caused old wells to blow out. I have also worked on coal fires and mine subsidence in eastern India and groundwater-driven subsidence beneath Delhi.</p>
-        <p>I joined UA Little Rock in 2026 after a Ph.D. in Geophysics at Southern Methodist University, where I held a NASA FINESST award.</p>
+        <p>I joined UA Little Rock in 2026 after a Ph.D. in Geophysics at Southern Methodist University, where I held a NASA FINESST award.${site.group.name ? html` I now lead the <a href="/group">${site.group.name}</a>, a new research group.` : ''}</p>
       </div>
       <ul class="intro-links">
         <li><a href="mailto:${site.email}">${site.email}</a></li>
@@ -84,8 +84,8 @@ ${band({
 })}
 
 ${band({
-  title: 'Recent publications',
-  body: html`<ul class="plain pub-list">${recent.map((p) => pubItem(p, { compact: true }))}</ul>
+  title: 'Selected publications',
+  body: html`<ul class="plain pub-list">${selected.map((p) => pubItem(p, { compact: true }))}</ul>
   <p class="actions"><a href="/publications">All publications</a></p>`,
 })}
 
@@ -105,11 +105,6 @@ ${band({
   body: html`<ul class="plain updates">
     ${updates.map((u) => html`<li><span class="when">${u.year}</span><span>${u.url ? link(u.url, u.text) : u.text}</span></li>`)}
   </ul>`,
-})}
-
-${band({
-  title: 'Lab',
-  body: html`<p>${site.group.name ? html`I lead the <a href="/group">${site.group.name}</a> at ${site.institutionShort}, a new group working on` : html`I’m building a <a href="/group">research group</a> at ${site.institutionShort} working on`} ${site.group.focus.toLowerCase()}.</p>`,
 })}
 `;
 }
