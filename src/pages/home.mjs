@@ -41,8 +41,8 @@ export function body() {
       <h1>${site.name}</h1>
       <p class="intro-role"><strong>${site.title}</strong><br>${site.department}, ${site.institution}</p>
       <div class="intro-bio">
-        <p>I use satellites to understand geohazards. For example, when oil, gas or water is pumped out of the subsurface, or wastewater is pumped in, the land above sinks and rises, usually too slowly for anyone to notice. I measure that motion with radar interferometry (InSAR) and GNSS, and use geomechanical models to work out what is driving it underground. Most of my work is in the Permian Basin of West Texas and New Mexico, where production and injection have reactivated faults and caused old wells to blow out. I have also worked on coal fires and mine subsidence in eastern India and groundwater-driven subsidence beneath Delhi.</p>
-        <p>I joined UA Little Rock in 2026 after a Ph.D. in Geophysics at Southern Methodist University, where I held a NASA FINESST award.${site.group.name ? html` I now lead the <a href="/group">${site.group.name}</a>, a new research group.` : ''}</p>
+        <p>I use satellites to study geohazards. Most of my work is in the Permian Basin of West Texas and New Mexico, where I use radar (InSAR) and models to track how oil and gas production and wastewater injection move the ground, reactivate faults and cause old wells to blow out. I have also studied coal fires in eastern India and sinking ground in Delhi.</p>
+        <p>I joined UA Little Rock in 2026 after a Ph.D. at Southern Methodist University, funded by NASA FINESST.${site.group.name ? html` I lead the <a href="/group">${site.group.name}</a>, a new research group.` : ''}</p>
       </div>
       <ul class="intro-links">
         <li><a href="mailto:${site.email}">${site.email}</a></li>
